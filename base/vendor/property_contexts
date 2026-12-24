@@ -209,6 +209,8 @@ ro.vendor.mtk_hidl_consolidation u:object_r:vendor_mtk_gps_support_prop:s0
 
 # MTK GMS
 ro.vendor.soc u:object_r:vendor_mtk_soc_prop:s0
+get_prop(untrusted_app_all, vendor_mtk_soc_prop)
+get_prop(shell, vendor_mtk_soc_prop)
 
 # rat config
 ro.vendor.mtk_protocol1_rat_config u:object_r:vendor_mtk_rat_config_prop:s0
@@ -397,6 +399,7 @@ ro.vendor.mtk_prefer_64bit_proc u:object_r:vendor_mtk_prefer64_prop:s0
 
 #=============mtk bt property====================
 ro.vendor.bluetooth.a2dp_aac_vbr.is_disabled           u:object_r:vendor_mtk_bt_aac_vbr_prop:s0
+ro.vendor.bluetooth.workaround.                        u:object_r:vendor_mtk_bt_workaround_prop:s0
 persist.vendor.bluetooth.leaudio_mode                  u:object_r:vendor_mtk_default_prop:s0
 persist.vendor.bluetooth.a2dp_src_sink_both_enable     u:object_r:vendor_mtk_default_prop:s0
 persist.vendor.bluetooth.blemesh_enable                u:object_r:vendor_mtk_default_prop:s0
